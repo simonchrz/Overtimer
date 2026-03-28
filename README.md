@@ -51,7 +51,7 @@ Du kannst alle Daten jederzeit löschen, indem du die App deinstallierst. Die iC
 Bei Fragen zum Datenschutz erreichst du uns unter:
 
 Simon Chrzanowski
-E-Mail: mail@chrzanowski.de
+E-Mail: simonch@gmx.de
 
 ---
 
@@ -102,4 +102,4 @@ You can delete all data at any time by uninstalling the app. iCloud data can be 
 For privacy-related questions, contact:
 
 Simon Chrzanowski
-Email: mail@chrzanowski.de
+Email: simonch@gmx.de
